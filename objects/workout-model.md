@@ -10,9 +10,9 @@ This documentation provides information about the `VdotWorkout` model, which rep
 | eventId     | string                           | Identifier of the event.                |
 | eventName   | string                           | Name of the event.                      |
 | eventDate   | string                           | Date and time of the event.             |
-| eventType   | [EventType](../enums/eventtype.md)               | Type of the event.                      |
-| eventStatus | [EventStatus](../enums/eventstatus.md)              | Status of the event.                    |
-| steps       | Array of objects of type [WorkoutStep](workout-step.md) or [WorkoutRepeatStep](workout-repeat-step.md) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](workout-step.md) or [WorkoutRepeatStep](workout-repeat-step.md)|
+| eventType   | [EventType](eventtype)               | Type of the event.                      |
+| eventStatus | [EventStatus](eventstatus)              | Status of the event.                    |
+| steps       | Array of objects of type [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step)|
 
 #### Sample response
 <details>  

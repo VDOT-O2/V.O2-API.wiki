@@ -8,7 +8,7 @@ This documentation provides information about the `Weight` model, which represen
 | Property    | Type            | Description                         |
 |-------------|-----------------|-------------------------------------|
 | value       | number         | The value of the weight.           |
-| displayUnit | [WeightType](../enums/weight)      | The display unit of the weight.    |
+| displayUnit | [WeightType](weight)      | The display unit of the weight.    |
 
 
 ### Example
