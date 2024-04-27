@@ -18,8 +18,8 @@ To access sandbox or production environment please use following host names:
 ## Endpoints
 
 Please find list of available endpoints:
-> - [List of REST API endpoints](endpoints-list)
+> - [List of REST API endpoints](List-Of-API-Endpoints)
 
 ## Status codes
 We use standard HTTP status codes to indicate the success or failure of an API request. \
-Please follow our [status codes documentation](status-codes) for more details.
+Please follow our [status codes documentation](Status-Codes) for more details.
