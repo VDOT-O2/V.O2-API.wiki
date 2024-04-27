@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Authentication](OAuth)
-* [API Endpoints](endpoints/index)
-* [Status codes](status-codes)
+* [API Endpoints](List-Of-API-Endpoints)
+* [Status codes](Status-Codes)
 
 * Models
   * [VdotWorkout](objects/workout-model)
