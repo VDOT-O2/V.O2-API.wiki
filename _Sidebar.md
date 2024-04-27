@@ -4,6 +4,6 @@
 * [Status codes](Status-Codes)
 
 * Models
-  * [VdotWorkout](objects/workout-model)
-  * [VdotWorkout Step](objects/workout-step)
-  * [VdotWorkout Repeat Step](objects/workout-repeat-step)
+  * [VdotWorkout](workout-model)
+  * [VdotWorkout Step](workout-step)
+  * [VdotWorkout Repeat Step](workout-repeat-step)
