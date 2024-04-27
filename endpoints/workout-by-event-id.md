@@ -7,7 +7,7 @@
 > read:workouts
 
 ##### Authorization
-> OAuth 2.0 [(documentation)](../OAuth.md)
+> OAuth 2.0 [(documentation)](../OAuth)
 
 ##### Parameters
 
@@ -33,7 +33,7 @@
 
 ##### Response Model
 
-VdotWorkout model, see [VdotWorkout](../objects/workout-model.md) object reference for a complete list of properties.
+VdotWorkout model, see [VdotWorkout](../objects/workout-model) object reference for a complete list of properties.
 
 ##### Sample response
 

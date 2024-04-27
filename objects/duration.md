@@ -7,7 +7,7 @@ This documentation provides information about the `DurationModel` class, which r
 
 | Property      | Type               | Description                                              |
 |---------------|--------------------|----------------------------------------------------------|
-| type          | [DurationType](../enums/duration.md) | The type of duration                            |
+| type          | [DurationType](../enums/duration) | The type of duration                            |
 | value         | number             | The value associated with the repeat condition.          |
 
 ## Example
