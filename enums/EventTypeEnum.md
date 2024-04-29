@@ -1,4 +1,9 @@
-## Enum: eventType
+# EventType Enum Documentation
+
+## Description
+This documentation provides information about the `EventType` enumeration, which represents different event types in workouts.
+
+## Enum Values
 
 | value            | description          |
 |------------------|----------------------|

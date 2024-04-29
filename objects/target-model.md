@@ -7,10 +7,10 @@ This documentation provides information about the `Target` class, which represen
 
 | Property   | Type               | Description                                       |
 |------------|--------------------|---------------------------------------------------|
-| type       | [TargetType](target) | The type of target.                               |
-| value      | number             | The value associated with the target.             |
-| valueLow   | number             | The low range value associated with the target.   |
-| valueHigh  | number             | The high range value associated with the target.  |
+| type       | [TargetType](TargetTypeEnum) | The type of target.                               |
+| value      | number (nullable)            | The value associated with the target.             |
+| valueLow   | number (nullable)            | The low range value associated with the target.   |
+| valueHigh  | number (nullable)            | The high range value associated with the target.  |
 
 
 

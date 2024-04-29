@@ -10,11 +10,11 @@ This documentation provides information about the `VdotWorkout` model, which rep
 | eventId     | string                           | Identifier of the event.                |
 | eventName   | string                           | Name of the event.                      |
 | eventDate   | string                           | Date and time of the event.             |
-| eventType   | [EventType](eventtype)               | Type of the event.                      |
-| eventStatus | [EventStatus](eventstatus)              | Status of the event.                    |
+| eventType   | [EventType](EventTypeEnum)               | Type of the event.                      |
+| eventStatus | [EventStatus](EventStatusEnum)              | Status of the event.                    |
 | steps       | Array of objects of type [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step)|
 
-#### Sample response
+#### Example
 <details>  
 
 ```json
@@ -33,11 +33,6 @@ This documentation provides information about the `VdotWorkout` model, which rep
                 "value": 1609.0
             },
             "target": null,
-            "strokeType": null,
-            "equipment": null,
-            "excerciseCategory": null,
-            "excerciseName": null,
-            "weight": null,
             "order": 1
         },
         {
@@ -57,11 +52,6 @@ This documentation provides information about the `VdotWorkout` model, which rep
                         "valueLow": 4.6121087074279785,
                         "valueHigh": 4.819277286529541
                     },
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 2
                 },
                 {
@@ -72,11 +62,6 @@ This documentation provides information about the `VdotWorkout` model, which rep
                         "value": 400.0
                     },
                     "target": null,
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 3
                 }
             ],
@@ -99,11 +84,6 @@ This documentation provides information about the `VdotWorkout` model, which rep
                         "valueLow": 5.1023731231689453,
                         "valueHigh": 5.3571429252624512
                     },
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 5
                 },
                 {
@@ -114,11 +94,6 @@ This documentation provides information about the `VdotWorkout` model, which rep
                         "value": 300.0
                     },
                     "target": null,
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 6
                 }
             ],
@@ -132,11 +107,6 @@ This documentation provides information about the `VdotWorkout` model, which rep
                 "value": 1609.0
             },
             "target": null,
-            "strokeType": null,
-            "equipment": null,
-            "excerciseCategory": null,
-            "excerciseName": null,
-            "weight": null,
             "order": 8
         }
     ]

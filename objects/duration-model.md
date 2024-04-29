@@ -7,13 +7,13 @@ This documentation provides information about the `DurationModel` class, which r
 
 | Property      | Type               | Description                                              |
 |---------------|--------------------|----------------------------------------------------------|
-| type          | [DurationType](duration) | The type of duration                            |
-| value         | number             | The value associated with the repeat condition.          |
+| type          | [DurationType](DurationTypeEnum) | The type of duration                            |
+| value         | number  (nullable)            | The value associated with the repeat condition.          |
 
 ## Example
 ```json
 {
-  "type": "calories",
+  "type": "distance",
   "value": 30.0
 }
 ```
