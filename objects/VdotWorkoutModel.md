@@ -12,7 +12,7 @@ This documentation provides information about the `VdotWorkout` model, which rep
 | eventDate   | string                           | Date and time of the event.             |
 | eventType   | [EventType](EventTypeEnum)               | Type of the event.                      |
 | eventStatus | [EventStatus](EventStatusTypeEnum)              | Status of the event.                    |
-| steps       | Array of objects of type [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step)|
+| steps       | Array of objects of type [WorkoutStep](WorkoutStepModel) or [WorkoutRepeatStep](WorkoutRepeatStepModel) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](WorkoutStepModel) or [WorkoutRepeatStep](WorkoutRepeatStepModel)|
 
 #### Example
 <details>  
