@@ -9,8 +9,8 @@ This documentation provides information about the `WorkoutStep` model, which rep
 |-------------------|-------------------------------------------------------|----------------------------------------------------------------|
 | type              | [StepType](StepTypeEnum)        | The type of the workout step. This property is always set to `Step`. |
 | intensity         | [IntensityType](IntensityTypeEnum)  | The intensity level of the workout step.                      |
-| duration          | [Duration](duration-model)                                         | The duration of the workout step.                             |
-| target            | [Target](target-model)                           | The target of the workout step.                               |
+| duration          | [Duration](DurationModel)                                         | The duration of the workout step.                             |
+| target            | [Target](TargetModel)                           | The target of the workout step.                               |
 | order             | number | The order of the workout step within the workout sequence. |
 ### Example
 

@@ -9,5 +9,5 @@ This documentation provides information about the `WorkoutRepeatStep` model, whi
 |----------|------|-------------|
 | type     | [StepType](StepTypeEnum) | The type of the workout step. This property is always set to `RepeatStep`. |
 | repeatValue |  number (nullable) | The repeat step value. |
-| steps    | Array of objects of type [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](workout-step) or [WorkoutRepeatStep](workout-repeat-step) |
+| steps    | Array of objects of type [WorkoutStep](WorkoutStepModel) or [WorkoutRepeatStep](WorkoutRepeatStepModel) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](WorkoutStepModel) or [WorkoutRepeatStep](WorkoutRepeatStepModel) |
 | order    | number | The order of the workout step within the workout sequence. |
