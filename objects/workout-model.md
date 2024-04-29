@@ -42,10 +42,7 @@ This documentation provides information about the `VdotWorkout` model, which rep
         },
         {
             "type": "repeatStep",
-            "repeat": {
-                "type": "untilStepsCompleted",
-                "value": 4.0
-            },
+            "repeatValue": 4.0,
             "steps": [
                 {
                     "type": "step",
@@ -87,10 +84,7 @@ This documentation provides information about the `VdotWorkout` model, which rep
         },
         {
             "type": "repeatStep",
-            "repeat": {
-                "type": "untilStepsCompleted",
-                "value": 3.0
-            },
+            "repeatValue": 3.0,
             "steps": [
                 {
                     "type": "step",
