@@ -12,6 +12,7 @@ This documentation provides information about the `WorkoutStep` model, which rep
 | duration          | [Duration](DurationModel)                                         | The duration of the workout step.                             |
 | target            | [Target](TargetModel)                           | The target of the workout step.                               |
 | order             | number | The order of the workout step within the workout sequence. |
+
 ### Example
 
 ```json
