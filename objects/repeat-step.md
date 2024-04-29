@@ -7,7 +7,6 @@ This documentation provides information about the `RepeatStep` class, which repr
 
 | Property      | Type               | Description                                              |
 |---------------|--------------------|----------------------------------------------------------|
-| type          | [RepeatType](repeat) | The type of repeat condition.                            |
 | value         | number             | The value associated with the repeat condition.          |
 
 
