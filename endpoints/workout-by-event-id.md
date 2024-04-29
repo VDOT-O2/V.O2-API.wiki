@@ -33,7 +33,7 @@
 
 ##### Response Model
 
-VdotWorkout model, see [VdotWorkout](workout-model) object reference for a complete list of properties.
+VdotWorkout model, see [VdotWorkout](VdotWorkoutModel) object reference for a complete list of properties.
 
 ##### Sample response
 
@@ -55,19 +55,11 @@ VdotWorkout model, see [VdotWorkout](workout-model) object reference for a compl
                 "value": 1609.0
             },
             "target": null,
-            "strokeType": null,
-            "equipment": null,
-            "excerciseCategory": null,
-            "excerciseName": null,
-            "weight": null,
             "order": 1
         },
         {
             "type": "repeatStep",
-            "repeat": {
-                "type": "untilStepsCompleted",
-                "value": 4.0
-            },
+            "repeatValue": 4.0,
             "steps": [
                 {
                     "type": "step",
@@ -82,11 +74,6 @@ VdotWorkout model, see [VdotWorkout](workout-model) object reference for a compl
                         "valueLow": 4.6121087074279785,
                         "valueHigh": 4.819277286529541
                     },
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 2
                 },
                 {
@@ -97,11 +84,6 @@ VdotWorkout model, see [VdotWorkout](workout-model) object reference for a compl
                         "value": 400.0
                     },
                     "target": null,
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 3
                 }
             ],
@@ -109,10 +91,7 @@ VdotWorkout model, see [VdotWorkout](workout-model) object reference for a compl
         },
         {
             "type": "repeatStep",
-            "repeat": {
-                "type": "untilStepsCompleted",
-                "value": 3.0
-            },
+            "repeatValue": 3.0,
             "steps": [
                 {
                     "type": "step",
@@ -127,11 +106,6 @@ VdotWorkout model, see [VdotWorkout](workout-model) object reference for a compl
                         "valueLow": 5.1023731231689453,
                         "valueHigh": 5.3571429252624512
                     },
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 5
                 },
                 {
@@ -142,11 +116,6 @@ VdotWorkout model, see [VdotWorkout](workout-model) object reference for a compl
                         "value": 300.0
                     },
                     "target": null,
-                    "strokeType": null,
-                    "equipment": null,
-                    "excerciseCategory": null,
-                    "excerciseName": null,
-                    "weight": null,
                     "order": 6
                 }
             ],
@@ -160,11 +129,6 @@ VdotWorkout model, see [VdotWorkout](workout-model) object reference for a compl
                 "value": 1609.0
             },
             "target": null,
-            "strokeType": null,
-            "equipment": null,
-            "excerciseCategory": null,
-            "excerciseName": null,
-            "weight": null,
             "order": 8
         }
     ]

@@ -38,7 +38,7 @@ Please note that difference between the from date and to date cannot be greater 
 
 ##### Response Model
 
-An array of VdotWorkout models, see [VdotWorkout](workout-model) object reference for a complete list of properties.
+An array of VdotWorkout models, see [VdotWorkout](VdotWorkoutModel) object reference for a complete list of properties.
 
 ##### Sample response
 
