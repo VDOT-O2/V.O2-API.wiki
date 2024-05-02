@@ -39,7 +39,7 @@ Valid GPS file (sent as form-data)
 ##### Example cURL request
 
 > ```javascript
-> curl --location 'https://vdoto2.com/api/v1/vdot-workouts/upload-gps?uploadId=sampleupload' \
+> curl --location 'https://vdoto2.com/api/v1/vdot-workouts/upload-gps/3973bf74-f0e8-4a54-8752-6240694ef447?uploadId=sampleupload' \
 > --header 'Authorization: Bearer your_bearer_token' \
 > --form '=@"/C:/files/file_with_gps_data.fit"'
 > ```
