@@ -9,6 +9,12 @@
 ##### Authorization
 > OAuth 2.0 [(documentation)](OAuth)
 
+##### Parameters
+
+> | name      |  type     | data type               | description                                                           |
+> |-----------|-----------|-------------------------|-----------------------------------------------------------------------|
+> | eventId   |  required | string                  | The specific event unique identifier  |
+
 ##### Query Parameters
 
 > | name      |  type     | data type               | description                                                           |
