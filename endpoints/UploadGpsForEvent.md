@@ -1,7 +1,7 @@
 ## Upload GPS data for specific event
 
 ##### Endpoint
- <code>POST</code> <code>/api/v1/upload-gps</code> Upload GPS data.
+ <code>POST</code> <code>/api/v1/upload-gps/{eventId}</code> Upload GPS data for specific {eventId}.
 
 ##### Required scope
 > write:upload-gps
