@@ -9,3 +9,4 @@ HTTP Status code summary
 > | `200`         | OK        | Successful response                                |
 > | `401`         | Unauthorized                | No valid bearer token provided |
 > | `404`         | Not Found         | The requested resource does not exist    |
+> | `429`         | Too Many Requests         | User exceeded API limit quota    |

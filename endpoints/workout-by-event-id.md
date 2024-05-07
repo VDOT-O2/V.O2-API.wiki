@@ -23,6 +23,7 @@
 > | `200`         | `application/json`        | Successful response                                |
 > | `401`         | `application/json`                | Bearer Token not valid or expired |
 > | `404`         | `application/json`         | Event or User not found    |
+> | `429`         | `application/json`         | Exceeded API limit quota    |
 
 ##### Example cURL request
 
