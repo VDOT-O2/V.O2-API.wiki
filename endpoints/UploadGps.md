@@ -1,7 +1,7 @@
 ## Upload GPS data
 
 ##### Endpoint
- <code>POST</code> <code>/api/v1/upload-gps</code> Upload GPS data.
+ <code>POST</code> <code>/api/vdot-workouts/v1/upload-gps</code> Upload GPS data.
 
 ##### Required scope
 > write:upload-gps
