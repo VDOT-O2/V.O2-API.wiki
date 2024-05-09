@@ -1,6 +1,6 @@
-# V.02 REST API - Status codes
+# V.O2 REST API - Status codes
 
-V.02 API uses conventional HTTP response codes to indicate the success or failure of an API request.
+V.O2 API uses conventional HTTP response codes to indicate the success or failure of an API request.
 
 HTTP Status code summary
 

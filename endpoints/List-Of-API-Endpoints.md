@@ -1,4 +1,4 @@
-# V.02 REST API Endpoints
+# V.O2 REST API Endpoints
 
 ## Workouts
 

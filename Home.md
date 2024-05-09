@@ -1,12 +1,12 @@
-# [BETA version] V.02 REST API documentation
+# [BETA version] V.O2 REST API documentation
 
-## V.02 REST API Overview
+## V.O2 REST API Overview
 
-The V.02 REST API is a set of HTTP endpoints that allow your application integration with V.02. \
+The V.O2 REST API is a set of HTTP endpoints that allow your application integration with V.O2. \
 All requests to our API require authentication (OAuth 2.0). Please follow our [OAuth 2.0 documentation](OAuth) to learn how to properly authorize your requests.
 
-## Request access to V.02 REST API
-Please contact us in case you would like to integrate your product with our V.02 REST API by sending email to: info@vdoto2.com
+## Request access to V.O2 REST API
+Please contact us in case you would like to integrate your product with our V.O2 REST API by sending email to: info@vdoto2.com
 
 ## Sandbox and Production environments
 
