@@ -1,7 +1,7 @@
 ## Upload GPS data
 
 ##### Endpoint
- <code>POST</code> <code>/api/vdot-workouts/v1/upload-gps</code> Upload GPS data.
+ <code>POST</code> <code>/v1/vdot-workouts/upload-gps</code> Upload GPS data.
 
 ##### Required scope
 > write:upload-gps
@@ -31,7 +31,7 @@
 ##### Example cURL request
 
 > ```javascript
-> curl --location 'https://vdoto2.com/api/v1/vdot-workouts/upload-gps?uploadId=sampleupload' \
+> curl --location 'https://api.vdoto2.com/v1/vdot-workouts/upload-gps?uploadId=sampleupload' \
 > --header 'Authorization: Bearer your_bearer_token' \
 > --form 'file=@"/C:/files/sample.fit"' \
 > --form 'uploadId="my upload id"' \

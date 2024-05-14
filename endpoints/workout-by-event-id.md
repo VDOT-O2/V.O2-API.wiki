@@ -1,7 +1,7 @@
 ## Workout Get By Event ID
 
 ##### Endpoint
- <code>GET</code> <code>/api/v1/vdot-workouts/{eventId}</code> Find complete workout based on provided {eventId}.
+ <code>GET</code> <code>/v1/vdot-workouts/{eventId}</code> Find complete workout based on provided {eventId}.
 
 ##### Required scope
 > read:workouts
@@ -28,7 +28,7 @@
 ##### Example cURL request
 
 > ```javascript
->  curl -X GET -H "Content-Type: application/json" https://vdoto2.com/api/v1/vdot-workouts/06ab5c70-2ec3-401b-8b01-d33a9a4f0a1f
+>  curl -X GET -H "Content-Type: application/json" https://api.vdoto2.com/v1/vdot-workouts/06ab5c70-2ec3-401b-8b01-d33a9a4f0a1f
 >	-h "Authorization=Bearer dem6soGFEJYHHLgOzzbsyCN8Oj1TsshLWEdCnPlVwOKl8lqII9uoU2vNfLbkFImAcIGUaf1l-yGr3wCVxbhFrsjC7JGshXZPnI34u44VvH1u_j0czs_IEt5J-c_puXA53xxQ-Y0ZZuLOu3dX18xFL27jClc0_GZPMcOfMMgvAkulX7YTPALZVq6QhCDxqcLzPLg29gNsFDEIDOTERQeiD0H8H701fyxavsETnziDEztSoWtc_FFI_sklritftE_X9LtLYAMDQ70paxUpY-3ZUA" \
 > ```
 

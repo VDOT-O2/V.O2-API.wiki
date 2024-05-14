@@ -1,7 +1,7 @@
 ## Upload GPS data for specific event
 
 ##### Endpoint
- <code>POST</code> <code>/api/v1/vdot-workouts/upload-gps/{eventId}</code> Upload GPS data for specific {eventId}.
+ <code>POST</code> <code>/v1/vdot-workouts/upload-gps/{eventId}</code> Upload GPS data for specific {eventId}.
 
 ##### Required scope
 > write:upload-gps
@@ -41,7 +41,7 @@ Valid GPS file (sent as form-data)
 ##### Example cURL request
 
 > ```javascript
-> curl --location 'https://vdoto2.com/api/v1/vdot-workouts/upload-gps/3973bf74-f0e8-4a54-8752-6240694ef447?uploadId=sampleupload' \
+> curl --location 'https://api.vdoto2.com/v1/vdot-workouts/upload-gps/3973bf74-f0e8-4a54-8752-6240694ef447?uploadId=sampleupload' \
 > --header 'Authorization: Bearer your_bearer_token' \
 > --form 'file=@"/C:/files/sample.fit"' \
 > --form 'uploadId="my upload id"' \
