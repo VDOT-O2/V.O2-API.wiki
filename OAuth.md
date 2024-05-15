@@ -14,7 +14,14 @@ The authorization code grant type is used to obtain both access tokens and refre
 
 The client initiates the flow by directing the resource owner's user-agent to the authorization endpoint. The client includes its client identifier, requested scope, local state, and a redirection URI to which the authorization server will send the user-agent back once access is granted (or denied).
 
-`https://api.vdoto2.com/oauth/authorize?client_id=test_client_&redirect_uri=https%3A%2F%2Fvdoto2.com&response_type=code&scope=read:workouts`
+`https://vdoto2.com/oauth/authorize?client_id=test_client_&redirect_uri=https%3A%2F%2Fvdoto2.com&response_type=code&scope=read:workouts`
+
+## Sandbox and Production environments
+
+Please use following host names to obtain authorization code:
+> - Sandbox: https://sandbox.vdoto2.com
+> - Production: https://vdoto2.com
+
 
 The client requests an access token from the authorization server's token endpoint by including the authorization code received in the previous step. When making the request, the client authenticates with the authorization server. The client includes the redirection URI used to obtain the authorization code for verification.
 
