@@ -55,5 +55,6 @@ The client can make a refresh request to the token endpoint in order to refresh 
 curl --compressed -v https://api.vdoto2.com/oauth/token \
 	-u test_client_1:test_secret \
 	-d "grant_type=refresh_token" \
+	-d "token=<your_expired_bearer_token>"
 	-d "refresh_token=6fd8d272-375a-4d8a-8d0f-43367dc8b791"
 ```
