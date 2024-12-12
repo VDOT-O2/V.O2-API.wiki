@@ -27,7 +27,7 @@ The client requests an access token from the authorization server's token endpoi
 
 ```
 
-curl --compressed -v https://api.vdoto2.com/oauth/token \
+curl --compressed -v https://app.vdoto2.com/oauth/token \
 	-d client_id=your_client_id \
 	-d client_secret=your_client_secret \
 	-d "grant_type=authorization_code" \
@@ -52,7 +52,7 @@ The authorization server authenticates the client, validates the authorization c
 The client can make a refresh request to the token endpoint in order to refresh the access token.
 
 ```
-curl --compressed -v https://api.vdoto2.com/oauth/token \
+curl --compressed -v https://app.vdoto2.com/oauth/token \
 	-u test_client_1:test_secret \
 	-d "grant_type=refresh_token" \
 	-d "token=<your_expired_bearer_token>"
