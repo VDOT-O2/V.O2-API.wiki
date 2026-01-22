@@ -19,7 +19,7 @@ The client initiates the flow by directing the resource owner's user-agent to th
 ## Sandbox and Production environments
 
 Please use following host names to obtain authorization code:
-> - Sandbox: https://app.staging.vdoto2.com
+> - Sandbox: https://app.sandbox.vdoto2.com
 > - Production: https://app.vdoto2.com
 
 
