@@ -19,8 +19,8 @@ The client initiates the flow by directing the resource owner's user-agent to th
 ## Sandbox and Production environments
 
 Please use following host names to obtain authorization code:
-> - Sandbox: https://sandbox.vdoto2.com
-> - Production: https://vdoto2.com
+> - Sandbox: https://app.staging.vdoto2.com
+> - Production: https://app.vdoto2.com
 
 
 The client requests an access token from the authorization server's token endpoint by including the authorization code received in the previous step. When making the request, the client authenticates with the authorization server. The client includes the redirection URI used to obtain the authorization code for verification.
