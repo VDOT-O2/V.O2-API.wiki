@@ -14,8 +14,8 @@ This documentation provides information about the `VdotWorkout` model, which rep
 | eventStatus | [EventStatus](EventStatusTypeEnum)              | Status of the event.                    |
 | plannedTime | number                              | Planned time for the workout in seconds. |
 | plannedDistance | number                          | Planned distance for the workout in meters. |
-| crossTrainingType | [CrossTrainingType](../enums/CrossTrainingTypeEnum) | Type of cross training activity. Only present when `eventType` is Cross Training. |
-| crossTrainingEffort | [CrossTrainingEffort](../enums/CrossTrainingEffortEnum) (nullable) | Effort level of cross training activity. Optional field, only present when `eventType` is Cross Training. |
+| crossTrainingType | [CrossTrainingType](CrossTrainingTypeEnum) | Type of cross training activity. Only present when `eventType` is Cross Training. |
+| crossTrainingEffort | [CrossTrainingEffort](CrossTrainingEffortEnum) (nullable) | Effort level of cross training activity. Optional field, only present when `eventType` is Cross Training. |
 | steps       | Array of objects of type [WorkoutStep](WorkoutStepModel), [WorkoutRepeatStep](WorkoutRepeatStepModel), or [WorkoutStrengthStep](WorkoutStrengthStepModel) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](WorkoutStepModel), [WorkoutRepeatStep](WorkoutRepeatStepModel), or [WorkoutStrengthStep](WorkoutStrengthStepModel) (only valid when `eventType` is `crossTraining`)|
 
 #### Example
