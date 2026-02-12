@@ -12,7 +12,11 @@ This documentation provides information about the `VdotWorkout` model, which rep
 | eventDate   | string                           | Date and time of the event.             |
 | eventType   | [EventType](EventTypeEnum)               | Type of the event.                      |
 | eventStatus | [EventStatus](EventStatusTypeEnum)              | Status of the event.                    |
-| steps       | Array of objects of type [WorkoutStep](WorkoutStepModel) or [WorkoutRepeatStep](WorkoutRepeatStepModel) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](WorkoutStepModel) or [WorkoutRepeatStep](WorkoutRepeatStepModel)|
+| plannedTime | number                              | Planned time for the workout in seconds. |
+| plannedDistance | number                          | Planned distance for the workout in meters. |
+| crossTrainingType | [CrossTrainingType](../enums/CrossTrainingTypeEnum) | Type of cross training activity. Only present when `eventType` is Cross Training. |
+| crossTrainingEffort | [CrossTrainingEffort](../enums/CrossTrainingEffortEnum) (nullable) | Effort level of cross training activity. Optional field, only present when `eventType` is Cross Training. |
+| steps       | Array of objects of type [WorkoutStep](WorkoutStepModel), [WorkoutRepeatStep](WorkoutRepeatStepModel), or [WorkoutStrengthStep](WorkoutStrengthStepModel) | Collection of workout steps for the event. Each object in array represents a speficic workout step type, indicated by the `type` field. Possible types: [WorkoutStep](WorkoutStepModel), [WorkoutRepeatStep](WorkoutRepeatStepModel), or [WorkoutStrengthStep](WorkoutStrengthStepModel) (only valid when `eventType` is `crossTraining`)|
 
 #### Example
 <details>  
@@ -24,6 +28,8 @@ This documentation provides information about the `VdotWorkout` model, which rep
     "eventDate": "2024-03-29T00:00:00",
     "eventType": "qualitySession",
     "status": "planned",
+    "plannedTime": 3600,
+    "plannedDistance": 8000,
     "steps": [
         {
             "type": "step",
@@ -112,5 +118,66 @@ This documentation provides information about the `VdotWorkout` model, which rep
     ]
 }
 
+```
+</details>
+
+#### Cross Training Example
+<details>  
+
+```json
+{
+    "eventId": "a5f2c3d1-4567-89ab-cdef-123456789abc",
+    "eventName": "Easy Bike Ride",
+    "eventDate": "2024-03-30T00:00:00",
+    "eventType": "crossTraining",
+    "status": "planned",
+    "plannedTime": 2400,
+    "plannedDistance": 15000,
+    "crossTrainingType": "bike",
+    "crossTrainingEffort": "easy",
+    "steps": []
+}
+
+```
+</details>
+
+#### Cross Training with Strength Steps Example
+<details>  
+
+```json
+{
+    "eventId": "b6e3d2f4-5678-90bc-def1-234567890def",
+    "eventName": "Lower Body Strength",
+    "eventDate": "2024-03-31T00:00:00",
+    "eventType": "crossTraining",
+    "status": "planned",
+    "plannedTime": 2700,
+    "plannedDistance": 0,
+    "crossTrainingType": "strength",
+    "crossTrainingEffort": "moderate",
+    "steps": [
+        {
+            "type": "step",
+            "exerciseName": "Plank",
+            "exercisePerSide": false,
+            "intensity": "active",
+            "duration": {
+                "type": "time",
+                "value": 300.0
+            },
+            "order": 1
+        },
+        {
+            "type": "step",
+            "intensity": "recovery",
+            "duration": {
+                "type": "time",
+                "value": 60.0
+            },
+            "target": null,
+            "order": 2
+        }
+    ]
+}
 ```
 </details>

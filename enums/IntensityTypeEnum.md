@@ -12,3 +12,4 @@ This documentation provides information about the `IntensityType` enumeration, w
 | cooldown        | Cooldown intensity level.   |
 | recovery        | Recovery intensity level.   |
 | interval        | Interval intensity level.   |
+| active          | Active intensity level.     |
