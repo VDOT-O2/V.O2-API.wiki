@@ -7,3 +7,4 @@
   * [VdotWorkout](VdotWorkoutModel)
   * [VdotWorkout Step](WorkoutStepModel)
   * [VdotWorkout Repeat Step](WorkoutRepeatStepModel)
+  * [VdotWorkout Strength Step](WorkoutStrengthStepModel)
