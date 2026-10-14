@@ -26,15 +26,17 @@ Please note that difference between the from date and to date cannot be greater 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
 > | `200`         | `application/json`        | Successful response                                |
+> | `400`         | `application/json`        | Invalid date range (see Limitations)               |
 > | `401`         | `application/json`                | Bearer Token not valid or expired |
+> | `403`         | `application/json`                | Bearer Token does not include the `read:workouts` scope |
 > | `404`         | `application/json`         | Event or User not found    |
 > | `429`         | `application/json`         | Exceeded API limit quota    |
 
 ##### Example cURL request
 
-> ```javascript
->  curl -X GET -H "Content-Type: application/json" https://api.vdoto2.com/v1/vdot-workouts/2024-01-01/2024-02-25
->	-h "Authorization=Bearer dem6soGFEJYHHLgOzzbsyCN8Oj1TsshLWEdCnPlVwOKl8lqII9uoU2vNfLbkFImAcIGUaf1l-yGr3wCVxbhFrsjC7JGshXZPnI34u44VvH1u_j0czs_IEt5J-c_puXA53xxQ-Y0ZZuLOu3dX18xFL27jClc0_GZPMcOfMMgvAkulX7YTPALZVq6QhCDxqcLzPLg29gNsFDEIDOTERQeiD0H8H701fyxavsETnziDEztSoWtc_FFI_sklritftE_X9LtLYAMDQ70paxUpY-3ZUA" \
+> ```bash
+> curl https://api.vdoto2.com/v1/vdot-workouts/2024-01-01/2024-02-25 \
+>	-H "Authorization: Bearer your_access_token"
 > ```
 
 ##### Response Model
